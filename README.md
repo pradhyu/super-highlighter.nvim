@@ -1,6 +1,6 @@
-# 🎨 `smart-highlighter.nvim`
+# 🎨 `super-highlighter.nvim`
 
-Ultra-fast, multi-keyword, pattern, and Treesitter scope-aware visual highlighter for Neovim.
+Ultra-fast, multi-keyword, pattern, and Treesitter scope-aware visual highlighter for Neovim (`require("smart_highlighter")`).
 
 ---
 
@@ -24,8 +24,9 @@ Using **`lazy.nvim`**:
 
 ```lua
 {
-  "pradhyu/smart-highlighter.nvim",
-  dir = "~/git/neovim-config-spec/smart-highlighter", -- Local development
+  "pradhyu/super-highlighter.nvim",
+  -- dir = "~/git/super-highlighter.nvim", -- Local development
+  main = "smart_highlighter",
   event = { "BufReadPost", "BufNewFile" },
   opts = {
     max_slots = 16,
