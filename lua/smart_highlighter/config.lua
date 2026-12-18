@@ -76,6 +76,7 @@ M.defaults = {
     export_quickfix = "<leader>hq",
     search_matches = "<leader>hf",
     search_matches_buffer = "<leader>hF",
+    help = "<leader>h?",
 
     -- Bookmarks
     add_bookmark = "<leader>hk",

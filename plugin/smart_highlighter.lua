@@ -341,6 +341,12 @@ end, {
   desc = "Open Floating HUD directly on Bookmarks tab",
 })
 
+vim.api.nvim_create_user_command("SmartHighlightHelp", function()
+  sh.help()
+end, {
+  desc = "Open colorful SuperHighlighter interactive cheatsheet",
+})
+
 -- Default Keymaps
 local config = require("smart_highlighter.config")
 if config.options.default_keymaps then
@@ -403,4 +409,5 @@ if config.options.default_keymaps then
   bind("n", km.jump_any_prev or "[H", function() sh.jump_any_prev() end, "SmartHighlight: Prev Match (Any Slot)")
   bind("n", km.jump_bookmark_next or "]k", function() sh.jump_bookmark_next() end, "SmartBookmark: Next Bookmark")
   bind("n", km.jump_bookmark_prev or "[k", function() sh.jump_bookmark_prev() end, "SmartBookmark: Prev Bookmark")
+  bind("n", km.help or "<leader>h?", function() sh.help() end, "SmartHighlight: Interactive Help Cheatsheet")
 end

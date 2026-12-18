@@ -5,6 +5,7 @@ local navigation = require("smart_highlighter.core.navigation")
 local presets = require("smart_highlighter.core.presets")
 local session = require("smart_highlighter.core.session")
 local hud = require("smart_highlighter.ui.hud")
+local cheatsheet = require("smart_highlighter.ui.cheatsheet")
 local picker = require("smart_highlighter.ui.picker")
 local statusline = require("smart_highlighter.ui.statusline")
 
@@ -198,6 +199,8 @@ M.get_git_branch = session.get_git_branch
 
 -- Forward UI APIs
 M.open_hud = hud.open
+M.help = cheatsheet.toggle
+M.open_help = cheatsheet.open
 M.export_quickfix = picker.export_to_quickfix
 M.open_bottom_pane = picker.open_bottom_pane
 M.search_matches = picker.telescope_picker
